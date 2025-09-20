@@ -1,6 +1,7 @@
 package application;
 
 import entities.ContaEmpresa;
+import entities.ContaPoupanca;
 
 public class ProgramHeranca {
     public static void main(String[] args) {
@@ -21,5 +22,13 @@ public class ProgramHeranca {
         contaEmpresa1.emprestimo(500.0);
 
         System.out.println(contaEmpresa1);
+
+//        ===============================
+
+        ContaPoupanca contaPoupanca = new ContaPoupanca(202, "Maria de Abreu", 500.0, 0.05);
+
+        contaPoupanca.saldoPoupanca();
+
+        System.out.println(contaPoupanca);
     }
 }
