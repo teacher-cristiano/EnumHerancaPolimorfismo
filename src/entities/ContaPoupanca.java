@@ -1,6 +1,6 @@
 package entities;
 
-public class ContaPoupanca extends Conta {
+public final class ContaPoupanca extends Conta {
     private Double rendimento;
 
     ContaPoupanca(){
@@ -22,5 +22,10 @@ public class ContaPoupanca extends Conta {
 
     public void saldoPoupanca(){
         saldo += saldo * rendimento;
+    }
+
+    @Override
+    public void saque(double quantia){
+        saldo -= quantia;
     }
 }

@@ -28,4 +28,10 @@ public class ContaEmpresa extends Conta {
         limite -= quantia + (quantia * 0.10);
         saldoTotal();
     }
+
+    @Override
+    public void saque(double quantia){
+        super.saque(quantia);
+        saldo -= 10.0;
+    }
 }

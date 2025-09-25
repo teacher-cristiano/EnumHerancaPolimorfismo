@@ -38,7 +38,7 @@ public class Conta {
     }
 
     public void saque(double quantia){
-        saldo -= quantia;
+        saldo -= quantia + 5.0;
     }
 
     public void deposito(double quantia){
